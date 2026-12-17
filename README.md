@@ -1,216 +1,359 @@
-<!-- ═══════════════════════════════════════════════════════════ -->
-
-<!-- INTRO -->
-
-<!-- ═══════════════════════════════════════════════════════════ -->
-
 <div align="center">
 
-MAHER FATIMA
-Software Engineer · Backend Systems · Applied AI
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=3" width="100%" />
 
-Engineering intelligent systems. Architecting dependable infrastructure.
+<br/>
 
-![Portfolio](https://img.shields.io/badge/PORTFOLIO-111111?style=flat-square&logo=vercel&logoColor=white) ![GitHub](https://img.shields.io/badge/GITHUB-111111?style=flat-square&logo=github&logoColor=white) ![LinkedIn](https://img.shields.io/badge/LINKEDIN-111111?style=flat-square&logo=linkedin&logoColor=white) ![Medium](https://img.shields.io/badge/MEDIUM-111111?style=flat-square&logo=medium&logoColor=white)
+<h1>MAHEK FATIMA</h1>
+
+<p>
+<strong>Software Engineer</strong>
+&nbsp;·&nbsp; Backend Systems
+&nbsp;·&nbsp; Applied AI
+</p>
+
+<p>
+<sub>ENGINEERING INTELLIGENT SYSTEMS. ARCHITECTING DEPENDABLE INFRASTRUCTURE.</sub>
+</p>
+
+<br/>
+
+<a href="https://mahek-fatima.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-161b22?style=flat-square&logo=vercel&logoColor=white" /></a> <a href="https://github.com/Maherimtiyaz"><img src="https://img.shields.io/badge/GITHUB-161b22?style=flat-square&logo=github&logoColor=white" /></a> <a href="https://www.linkedin.com/in/mahek-fatima"><img src="https://img.shields.io/badge/LINKEDIN-161b22?style=flat-square&logo=linkedin&logoColor=white" /></a> <a href="https://medium.com/@mahimaher343"><img src="https://img.shields.io/badge/MEDIUM-161b22?style=flat-square&logo=medium&logoColor=white" /></a>
+
+<br/><br/>
 
 </div>
 
-I design and engineer software systems at the intersection of backend infrastructure, distributed computation, and applied artificial intelligence.
+<p align="center">
+I design and engineer software systems at the intersection of
+<strong>backend infrastructure, distributed computation, and applied artificial intelligence.</strong>
+</p>
 
-My work focuses on architectural integrity, computational efficiency, and deliberate abstraction — translating complex requirements into resilient, maintainable, production-oriented systems.
+<p align="center">
+My work revolves around architectural integrity, computational efficiency,
+and deliberate abstraction — translating complex requirements into
+resilient, maintainable, production-oriented systems.
+</p>
 
-I am particularly interested in how systems communicate, how intelligence is orchestrated, how data traverses computational pipelines, and how architectural decisions shape reliability at scale.
+<br/>
 
 <div align="center">
-
-SYSTEMS THINKING   ·   AI ENGINEERING   ·   BACKEND ARCHITECTURE
-
+<code> SYSTEMS THINKING </code>
+&nbsp; <code> AI ENGINEERING </code>
+&nbsp; <code> BACKEND ARCHITECTURE </code>
 </div>
 
-◈ SELECTED ENGINEERING
+<br/>
 
-01 / ENGINEERING PORTFOLIO
+<hr/>
 
-Selected work across agentic computation, AI infrastructure, backend architecture, and developer tooling.
+<h2>◈ &nbsp; SELECTED ENGINEERING</h2>
 
-01. Career Agent
+<p><sub>01 / ENGINEERING PORTFOLIO</sub></p>
 
-Agentic AI · Autonomous Orchestration · Execution Governance
+<p>
+Selected work across agentic computation, AI infrastructure,
+backend architecture, and developer tooling.
+</p>
 
-An autonomous opportunity-discovery and outreach system that translates natural-language objectives into actionable workflows, enriched professional contacts, and personalized communication.
+<br/>
 
-Bounded ReAct orchestration, dynamic tool selection, and execution tracing.
-Human-in-the-loop authorization and controlled execution boundaries.
-Multi-provider LLM abstraction, fallback mechanisms, and credit-aware execution.
-Redis-backed caching, persistent lead management, and encrypted credentials.
+<h3>01. Career Agent</h3>
 
-PYTHON · FASTAPI · POSTGRESQL · REDIS · NEXT.JS · DOCKER · LLM AGENTS
+<p><strong>Agentic AI · Autonomous Orchestration · Execution Governance</strong></p>
 
-↗ Repository
+<p>
+An autonomous opportunity-discovery and outreach system that translates
+natural-language objectives into actionable workflows, enriched
+professional contacts, and personalized communication.
+</p>
 
-02. AI Document Intelligence
+<ul>
+<li>Bounded ReAct orchestration, dynamic tool selection, and execution tracing.</li>
+<li>Human-in-the-loop authorization and controlled execution boundaries.</li>
+<li>Multi-provider LLM abstraction and credit-aware execution.</li>
+<li>Redis-backed caching, persistent lead management, and encrypted credentials.</li>
+</ul>
 
-Retrieval-Augmented Generation · Semantic Search · Distributed Processing
+<p>
+<code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code>
+<code>Redis</code> <code>Next.js</code> <code>Docker</code>
+</p>
 
-A document intelligence platform implementing contextual retrieval and grounded question answering through an end-to-end document-processing architecture.
+<p><a href="https://github.com/Maherimtiyaz/career-agent">↗ View Repository</a></p>
 
-Automated document ingestion, extraction, and semantic chunking.
-Dense vector representations and similarity-based retrieval.
-Asynchronous processing through Celery and Redis.
-Context-grounded LLM inference and persistent document metadata.
+<hr/>
 
-PYTHON · FASTAPI · FAISS · CELERY · REDIS · POSTGRESQL · REACT
+<h3>02. AI Document Intelligence</h3>
 
-↗ Repository
+<p><strong>Retrieval-Augmented Generation · Semantic Search · Distributed Processing</strong></p>
 
-03. AI Operating System
+<p>
+A document intelligence platform implementing contextual retrieval
+and grounded question answering through an end-to-end
+document-processing architecture.
+</p>
 
-Local AI Inference · Voice Interfaces · Extensible Automation
+<ul>
+<li>Automated document ingestion, extraction, and semantic chunking.</li>
+<li>Dense vector representations and similarity-based retrieval.</li>
+<li>Asynchronous processing through Celery and Redis.</li>
+<li>Context-grounded LLM inference and persistent document metadata.</li>
+</ul>
 
-A cross-platform AI productivity environment integrating speech intelligence, multi-model agents, and programmable desktop automation.
+<p>
+<code>Python</code> <code>FastAPI</code> <code>FAISS</code>
+<code>Celery</code> <code>Redis</code> <code>PostgreSQL</code>
+</p>
 
-Local speech recognition through Whisper.
-Voice activity detection and audio-processing workflows.
-Multi-model agent integration and MCP extensibility.
-Plugin-oriented architecture and visual automation capabilities.
+<p><a href="https://github.com/Maherimtiyaz/AI_Resume_Analyzer">↗ View Repository</a></p>
 
-PYTHON · PYQT6 · WHISPER · WEBRTC VAD · MCP
+<hr/>
 
-↗ Repository
+<h3>03. AI Operating System</h3>
 
-04. AI Personal Brand Engineer
+<p><strong>Local AI Inference · Voice Interfaces · Extensible Automation</strong></p>
 
-Agentic Workflows · Knowledge Engineering · Human Supervision
+<p>
+A cross-platform AI productivity environment integrating speech
+intelligence, multi-model agents, and programmable desktop automation.
+</p>
 
-A human-governed AI copilot that transforms engineering experiences, technical knowledge, and project activity into researched and personalized professional content.
+<ul>
+<li>Local speech recognition through Whisper.</li>
+<li>Voice activity detection and audio-processing workflows.</li>
+<li>Multi-model agent integration and MCP extensibility.</li>
+<li>Plugin-oriented architecture and visual automation capabilities.</li>
+</ul>
 
-Structured research and content-generation pipelines.
-Knowledge-grounded drafting and contextual synthesis.
-Human review, approval, and publishing controls.
-Scheduling, analytics, and workflow automation.
+<p>
+<code>Python</code> <code>PyQt6</code> <code>Whisper</code>
+<code>WebRTC VAD</code> <code>MCP</code>
+</p>
 
-PYTHON · LLM APIS · AI AGENTS · AUTOMATION · DOCKER
+<p><a href="https://github.com/Maherimtiyaz/ai-operating-system">↗ View Repository</a></p>
 
-↗ Repository
+<hr/>
 
-05. Atlas
+<h3>04. AI Personal Brand Engineer</h3>
 
-Developer Infrastructure · Codebase Intelligence · Architectural Visualization
+<p><strong>Agentic Workflows · Knowledge Engineering · Human Supervision</strong></p>
 
-An interactive codebase exploration tool designed to translate repository structures into comprehensible architectural representations.
+<p>
+A human-governed AI copilot that transforms engineering experiences,
+technical knowledge, and project activity into researched
+and personalized professional content.
+</p>
 
-Repository structure and dependency visualization.
-Feature-oriented codebase exploration.
-Architectural mapping and product-flow comprehension.
-Visual exports for technical documentation.
+<ul>
+<li>Structured research and content-generation pipelines.</li>
+<li>Knowledge-grounded drafting and contextual synthesis.</li>
+<li>Human review, approval, and publishing controls.</li>
+<li>Scheduling, analytics, and workflow automation.</li>
+</ul>
 
-TYPESCRIPT · REACT · VITE · REPOSITORY ANALYSIS
+<p>
+<code>Python</code> <code>LLM APIs</code> <code>AI Agents</code>
+<code>Automation</code> <code>Docker</code>
+</p>
 
-↗ Repository
+<p><a href="https://github.com/Maherimtiyaz/content-agent">↗ View Repository</a></p>
 
-06. Real-Time Communication Backend
+<hr/>
 
-Asynchronous Systems · Stateful Communication · API Infrastructure
+<h3>05. Atlas</h3>
 
-A real-time messaging backend emphasizing authenticated connection management and persistent communication.
+<p><strong>Developer Infrastructure · Codebase Intelligence · Architectural Visualization</strong></p>
 
-Bidirectional WebSocket communication.
-JWT-authenticated connection lifecycles.
-Persistent conversation and message storage.
-Asynchronous API architecture.
+<p>
+An interactive codebase exploration tool designed to translate
+repository structures into comprehensible architectural representations.
+</p>
 
-PYTHON · FASTAPI · WEBSOCKETS · POSTGRESQL · JWT · ASYNCIO
+<ul>
+<li>Repository structure and dependency visualization.</li>
+<li>Feature-oriented codebase exploration.</li>
+<li>Architectural mapping and product-flow comprehension.</li>
+<li>Visual exports for technical documentation.</li>
+</ul>
 
-↗ Repository
+<p>
+<code>TypeScript</code> <code>React</code> <code>Vite</code>
+<code>Repository Analysis</code>
+</p>
 
-07. Authentication Infrastructure
+<p><a href="https://github.com/Maherimtiyaz/atlas">↗ View Repository</a></p>
 
-Identity Engineering · Access Control · Security Architecture
+<hr/>
 
-A reusable authentication service designed around secure identity management and controlled resource access.
+<h3>06. Real-Time Communication Backend</h3>
 
-JWT authentication, token rotation, and session management.
-Token revocation and session invalidation.
-Bcrypt credential hashing and role-based authorization.
-Database-backed token auditability and secure cookie handling.
+<p><strong>Asynchronous Systems · Stateful Communication · API Infrastructure</strong></p>
 
-PYTHON · FASTAPI · POSTGRESQL · JWT · BCRYPT · RBAC
+<p>
+A real-time messaging backend emphasizing authenticated
+connection management and persistent communication.
+</p>
 
-↗ Repository
-
-08. Multi-Tenant Task Management API
-
-Backend Architecture · Relational Integrity · Tenant Isolation
-
-A modular REST infrastructure implementing tenant-scoped resource management and authorization boundaries.
-
-Multi-tenant data access and resource isolation.
-Role-based authorization and JWT identity.
-Relational persistence with PostgreSQL.
-Containerization and automated CI/CD.
-
-PYTHON · FASTAPI · POSTGRESQL · DOCKER · GITHUB ACTIONS
-
-↗ Repository
-
-◌ CURRENTLY EXPLORING
-Project	Research Direction
-Treadmill	Model Efficiency · AI Infrastructure
-Sift	Voice Interfaces · Workflow Automation
-
-Explore all repositories →
-
-◈ TECHNICAL ARSENAL
-
-02 / TECHNOLOGY & ENGINEERING DISCIPLINES
-
-Discipline	Technologies
-Languages	Python · TypeScript · JavaScript · SQL
-Backend	FastAPI · Node.js · Express · REST
-Data Infrastructure	PostgreSQL · Redis · MongoDB · SQLAlchemy
-AI Systems	RAG · LLMs · Embeddings · Vector Retrieval · Tool Calling
-Communication	WebSockets · HTTP · Asynchronous Messaging
-Security	JWT · RBAC · Cryptographic Verification · OWASP
-Infrastructure	Docker · Linux · Git · GitHub Actions · CI/CD
-Quality Engineering	pytest · Vitest · Integration & Regression Testing
-◈ ENGINEERING PRINCIPLES
-
-03 / DESIGN PHILOSOPHY
-
-01 — Architectural Clarity
-
-Composable abstractions, explicit boundaries, separation of concerns, and domain-oriented design.
-
-02 — Computational Efficiency
-
-Optimized data access, asynchronous execution, resource utilization, and algorithmic complexity.
-
-03 — Resilience by Design
-
-Deterministic behavior, fault isolation, idempotent operations, and predictable failure semantics.
-
-04 — Security as an Invariant
-
-Identity, authorization, data isolation, and trust boundaries as foundational architectural properties.
-
-05 — Pragmatic Intelligence
-
-Integrating artificial intelligence where it delivers measurable utility rather than complexity for novelty.
-
-◈ OPEN SOURCE
-
-04 / COMMUNITY & COLLABORATION
-
-Contributing to collaborative engineering ecosystems through implementation improvements, testing, and maintainability-oriented changes.
-
-YATL — Exception-handling improvements.
-DeepAlpha — Asynchronous testing infrastructure.
+<ul>
+<li>Bidirectional WebSocket communication.</li>
+<li>JWT-authenticated connection lifecycles.</li>
+<li>Persistent conversation and message storage.</li>
+<li>Asynchronous API architecture.</li>
+</ul>
+
+<p>
+<code>Python</code> <code>FastAPI</code> <code>WebSockets</code>
+<code>PostgreSQL</code> <code>JWT</code>
+</p>
+
+<p><a href="https://github.com/Maherimtiyaz/Chat_Backend">↗ View Repository</a></p>
+
+<hr/>
+
+<h3>07. Authentication Infrastructure</h3>
+
+<p><strong>Identity Engineering · Access Control · Security Architecture</strong></p>
+
+<p>
+A reusable authentication service designed around secure
+identity management and controlled resource access.
+</p>
+
+<ul>
+<li>JWT authentication, token rotation, and session management.</li>
+<li>Token revocation and session invalidation.</li>
+<li>Bcrypt credential hashing and role-based authorization.</li>
+<li>Database-backed token auditability and secure cookie handling.</li>
+</ul>
+
+<p>
+<code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code>
+<code>JWT</code> <code>bcrypt</code> <code>RBAC</code>
+</p>
+
+<p><a href="https://github.com/Maherimtiyaz/Auth-service">↗ View Repository</a></p>
+
+<hr/>
+
+<h3>08. Multi-Tenant Task Management API</h3>
+
+<p><strong>Backend Architecture · Relational Integrity · Tenant Isolation</strong></p>
+
+<p>
+A modular REST infrastructure implementing tenant-scoped
+resource management and authorization boundaries.
+</p>
+
+<ul>
+<li>Multi-tenant data access and resource isolation.</li>
+<li>Role-based authorization and JWT identity.</li>
+<li>Relational persistence with PostgreSQL.</li>
+<li>Containerization and automated CI/CD.</li>
+</ul>
+
+<p>
+<code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code>
+<code>Docker</code> <code>GitHub Actions</code>
+</p>
+
+<p><a href="https://github.com/Maherimtiyaz/Task-Manager-API">↗ View Repository</a></p>
+
+<hr/>
+
+<h2>◈ &nbsp; CURRENTLY EXPLORING</h2>
+
+<table>
+<tr>
+<td width="25%"><strong>Treadmill</strong></td>
+<td>Model Efficiency · AI Infrastructure</td>
+</tr>
+<tr>
+<td><strong>Sift</strong></td>
+<td>Voice Interfaces · Workflow Automation</td>
+</tr>
+</table>
+
+<p align="right">
+<a href="https://github.com/Maherimtiyaz?tab=repositories">Explore all repositories ↗</a>
+</p>
+
+<hr/>
+
+<h2>◈ &nbsp; TECHNICAL ARSENAL</h2>
+
+<p><sub>02 / TECHNOLOGY & ENGINEERING DISCIPLINES</sub></p>
+
+<table>
+<tr>
+<td><strong>Languages</strong></td>
+<td>Python · TypeScript · JavaScript · SQL</td>
+</tr>
+<tr>
+<td><strong>Backend</strong></td>
+<td>FastAPI · Node.js · Express · REST</td>
+</tr>
+<tr>
+<td><strong>Data</strong></td>
+<td>PostgreSQL · Redis · MongoDB · SQLAlchemy</td>
+</tr>
+<tr>
+<td><strong>AI Systems</strong></td>
+<td>RAG · LLMs · Embeddings · Vector Retrieval · Tool Calling</td>
+</tr>
+<tr>
+<td><strong>Communication</strong></td>
+<td>WebSockets · HTTP · Asynchronous Messaging</td>
+</tr>
+<tr>
+<td><strong>Security</strong></td>
+<td>JWT · RBAC · Cryptographic Verification · OWASP</td>
+</tr>
+<tr>
+<td><strong>Infrastructure</strong></td>
+<td>Docker · Linux · Git · GitHub Actions · CI/CD</td>
+</tr>
+<tr>
+<td><strong>Quality Engineering</strong></td>
+<td>pytest · Vitest · Integration & Regression Testing</td>
+</tr>
+</table>
+
+<hr/>
+
+<h2>◈ &nbsp; ENGINEERING PRINCIPLES</h2>
+
+<p><strong>01 / Architectural Clarity</strong><br/>
+Composable abstractions, explicit boundaries, separation of concerns, and domain-oriented design.</p>
+
+<p><strong>02 / Computational Efficiency</strong><br/>
+Optimized data access, asynchronous execution, resource utilization, and algorithmic complexity.</p>
+
+<p><strong>03 / Resilience by Design</strong><br/>
+Deterministic behavior, fault isolation, idempotent operations, and predictable failure semantics.</p>
+
+<p><strong>04 / Security as an Invariant</strong><br/>
+Identity, authorization, data isolation, and trust boundaries as foundational architectural properties.</p>
+
+<p><strong>05 / Pragmatic Intelligence</strong><br/>
+Integrating artificial intelligence where it delivers measurable utility rather than complexity for novelty.</p>
+
+<hr/>
+
+<h2>◈ &nbsp; OPEN SOURCE</h2>
+
+<p><sub>03 / COMMUNITY & COLLABORATION</sub></p>
+
+<strong>YATL</strong> — Exception-handling improvements.
+<strong>DeepAlpha</strong> — Asynchronous testing infrastructure.
 
 I value rigorous code review, reproducible behavior, meaningful abstractions, and contributions that strengthen the broader engineering ecosystem.
 
-◈ CURRENT INTERESTS
+<hr/>
 
-05 / CONTINUOUS EXPLORATION
+<h2>◈ &nbsp; CURRENT INTERESTS</h2>
+
+<p><sub>04 / CONTINUOUS EXPLORATION</sub></p>
 
 Distributed systems and fault-tolerant computation.
 Autonomous agents and multi-agent orchestration.
@@ -218,30 +361,34 @@ Retrieval architectures and context-aware inference.
 Database internals and query optimization.
 Scalable service design and infrastructure automation.
 Formal reasoning, software architecture, and system reliability.
-◈ GITHUB ACTIVITY
 
-06 / CONSISTENCY & CONTRIBUTIONS
+<hr/>
+
+<h2>◈ &nbsp; GITHUB ACTIVITY</h2>
 
 <div align="center">
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Maherimtiyaz&theme=github-compact&hide_border=true&area=true)
+<a href="https://github.com/Maherimtiyaz">
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Maherimtiyaz&theme=github-compact&hide_border=true&area=true" alt="GitHub Contribution Graph"/>
+</a>
 
 </div>
 
-◈ CONNECT
+<hr/>
 
-07 / LET'S BUILD SOMETHING MEANINGFUL
+<h2>◈ &nbsp; CONNECT</h2>
 
-Open to intellectually stimulating engineering challenges, meaningful open-source initiatives, and opportunities to build systems with real-world utility.
+<p>
+Open to intellectually stimulating engineering challenges, meaningful
+open-source initiatives, and opportunities to build systems with real-world utility.
+</p>
 
 <div align="center">
 
-PORTFOLIO   ·   GITHUB   ·   LINKEDIN   ·   MEDIUM
+<a href="https://mahek-fatima.vercel.app/">PORTFOLIO</a>   ·   <a href="https://github.com/mahekmee">GITHUB</a>   ·   <a href="https://www.linkedin.com/in/mahek-fatima">LINKEDIN</a>   ·   <a href="https://medium.com/@mahimaher343">MEDIUM</a>
 
-<br/>
+<br/><br/>
 
-Engineering with intent. Architecting with precision.
-
-© MAHER FATIMA · BUILT WITH CURIOSITY & PRECISION
+ENGINEERING WITH INTENT. ARCHITECTING WITH PRECISION.
 
 </div>
