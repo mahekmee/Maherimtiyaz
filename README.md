@@ -1,97 +1,212 @@
-<!--
-  Before you commit:
-  1. Upload header-light.svg and header-dark.svg into an "assets" folder in this repo.
-  2. Replace <YOUR-RENDER-URL> with the live URL of the Doc API, or delete that link.
-  3. Sift, Layover, BookFlow and YATL are plain text because I couldn't verify public repo links. Link them if they're public.
-  4. Delete anything under "02 Currently" that stops being true.
--->
+MAHER FATIMA
+Software Engineer · Backend Architectures · Applied AI
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="/header-dark.svg">
-  <img src="/header-light.svg" alt="File 001. Mahek Fatima, backend engineer. Python, FastAPI, PostgreSQL. Open to remote internships." width="100%">
-</picture>
-</div>
+I design and engineer software systems at the intersection of backend infrastructure, distributed computation, and applied artificial intelligence.
 
-<div align="center">
-<sub>
-<a href="#01-selected-work">01 Selected work</a> · <a href="#02-currently">02 Currently</a> · <a href="#03-field-work">03 Field work</a> · <a href="#04-stack">04 Stack</a> · <a href="#05-library">05 Library</a> · <a href="#06-ledger">06 Ledger</a> · <a href="#07-contact">07 Contact</a>
-</sub>
-</div>
+My engineering philosophy revolves around architectural integrity, computational efficiency, and deliberate abstraction — transforming complex requirements into resilient, maintainable, and production-oriented systems.
 
-<br/>
+I am particularly interested in the underlying mechanics of software: how systems communicate, how intelligence is orchestrated, how data traverses computational pipelines, and how architectural decisions influence reliability at scale.
 
-Backend engineer. I build APIs and the plumbing around LLM features, and I ship them, usually with a deadline attached.
+Portfolio · LinkedIn · Medium
 
-## 01 Selected work
+01 / ENGINEERED SYSTEMS
 
-| No. | Project | What it is | Status |
-|:---:|---------|------------|:------:|
-| 001 | [AI_Powered_Doc_API](https://github.com/Maherimtiyaz/AI_Powered_Doc_API) | Upload documents, ask questions over them. FastAPI and PostgreSQL with OpenAI embeddings, cosine similarity in NumPy. Reworked around Render's ephemeral disk. [Live demo](<YOUR-RENDER-URL>) | LIVE |
-| 002 | [career-agent](https://github.com/Maherimtiyaz/career-agent) | Career operating system for students chasing remote internships. FastAPI, PostgreSQL, Redis, Next.js, Docker Compose. Live scrapers and a daily email digest. | BUILDING |
-| 003 | [Chat_Backend](https://github.com/Maherimtiyaz/Chat_Backend) | Real-time messaging over WebSockets with JWT-authenticated connections and PostgreSQL persistence. | SHIPPED |
-| 004 | [Auth-service](https://github.com/Maherimtiyaz/Auth-service) | Stateless JWT auth with bcrypt and role-based access control, built to drop into a microservice setup. | SHIPPED |
-| 005 | Sift | Voice note in, sorted tasks, calendar items and a draft message out. | BUILDING |
-| 006 | [glowmark](https://github.com/Maherimtiyaz/glowmark) · [site](https://maherimtiyaz.github.io/glowmark/) | Turns a markdown file into styled HTML. | BUILDING |
-| 007 | Layover | A free, no-sign-up web app that turns plans into shareable boarding passes. Next.js. | BUILDING |
+Selected work across agentic computation, AI infrastructure, backend engineering, and developer tooling.
 
-Also in the archive: BookFlow · [Task-Manager-API](https://github.com/Maherimtiyaz/Task-Manager-API) · [ai-operating-system](https://github.com/Maherimtiyaz/ai-operating-system) · [content-agent](https://github.com/Maherimtiyaz/content-agent) · [Shipstory](https://github.com/Maherimtiyaz/Shipstory) · [Tagline](https://github.com/Maherimtiyaz/Tagline)
+01. Career Agent
 
-## 02 Currently
+Agentic AI · Autonomous Orchestration · Execution Governance
 
-```text
-BUILDING     career-agent -> an autonomous outreach agent
-             plan / search / find contact / draft / human approval / send / log
-NEXT         Homingo hackathon, Agents track (kicks off 21 Nov)
-OSS TARGET   litestar-org/advanced-alchemy
-LOOKING FOR  remote backend internship
-```
+An autonomous opportunity-discovery and outreach system that translates natural-language objectives into actionable workflows, enriched professional contacts, and personalized communication.
 
-## 03 Field work
+Bounded ReAct orchestration with dynamic tool selection and execution traces.
+Human-in-the-loop authorization for irreversible operations.
+Multi-provider LLM abstraction with fallback and credit-aware execution.
+Redis-backed caching, persistent lead management, and encrypted API credentials.
 
-**Open source**
-- **YATL**: error handling with a custom exception class (issue #73, PR #80). Merged.
+Python FastAPI PostgreSQL Redis Next.js Docker LLM Agents
 
-**Hackathons**
-- **GitLab Transcend**: CascadeAgent, a security cascade remediation tool in FastAPI. Submitted.
-- **Flip the Switch (WeMakeDevs x Switch)**: an incident-triage harness with a "blameless memory" built from past incidents. Submitted.
+Source ↗
 
-## 04 Stack
+02. AI Document Intelligence
 
-- **Languages**: Python, TypeScript, SQL
-- **Backend**: FastAPI, WebSockets, REST, JWT, async Python
-- **Data**: PostgreSQL, Redis, SQLAlchemy, Alembic, MongoDB
-- **AI**: OpenAI and Anthropic APIs, Whisper, embeddings, prompt design
-- **Frontend**: Next.js, Tailwind, Framer Motion
-- **Infra**: Docker Compose, GitHub Actions, Render, pytest
+Retrieval-Augmented Generation · Semantic Search · Distributed Processing
 
-## 05 Library
+A document intelligence platform implementing contextual information retrieval and grounded question answering through an end-to-end document-processing architecture.
 
-Off track: books, Formula 1, games.
+Automated document ingestion, extraction, and semantic chunking.
+Dense vector representations and similarity-based retrieval.
+Asynchronous processing with Celery and Redis.
+Context-grounded LLM inference and persistent document metadata.
 
-Books are the hobby that turned into a project. BookFlow is a reading system with spaced repetition, a knowledge graph and a focus timer.
+Python FastAPI FAISS Celery Redis PostgreSQL React
 
-<!-- When you're ready, add "Currently reading" and a favourite book or two here. -->
+Source ↗
 
-## 06 Ledger
+03. AI Operating System
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Maherimtiyaz&show_icons=true&custom_title=06%20Ledger&bg_color=0B0F0E&border_color=1E2926&border_radius=10&title_color=34D3A1&icon_color=34D3A1&text_color=D9D6CE&ring_color=34D3A1">
-  <img alt="GitHub stats for Maherimtiyaz" height="165" src="https://github-readme-stats.vercel.app/api?username=Maherimtiyaz&show_icons=true&custom_title=06%20Ledger&bg_color=EDE8DB&border_color=CFC8B4&border_radius=10&title_color=0E6B58&icon_color=0E6B58&text_color=1B1B1B&ring_color=0E6B58">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Maherimtiyaz&layout=compact&langs_count=6&hide=html,css&custom_title=Top%20languages&bg_color=0B0F0E&border_color=1E2926&border_radius=10&title_color=34D3A1&text_color=D9D6CE">
-  <img alt="Most used languages" height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maherimtiyaz&layout=compact&langs_count=6&hide=html,css&custom_title=Top%20languages&bg_color=EDE8DB&border_color=CFC8B4&border_radius=10&title_color=0E6B58&text_color=1B1B1B">
-</picture>
-</div>
+Local AI Inference · Voice Interfaces · Extensible Automation
 
-## 07 Contact
+A cross-platform AI productivity environment integrating speech intelligence, multi-model agents, and programmable desktop automation.
 
-Open to opportunities and collaboration, even if you want to connect. Email is the fastest way to reach me.
+Local speech recognition through Whisper.
+Voice activity detection and audio-processing workflows.
+Multi-model agent integration and MCP extensibility.
+Plugin-oriented architecture and visual automation capabilities.
 
-[mahekimtiyaz7@gmail.com](mailto:mahekimtiyaz7@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mahek-fatima) · [X](https://x.com/itzmaherimtiyaz) · [Portfolio](https://mahekportfoliov2.vercel.app/)
+Python PyQt6 Whisper WebRTC VAD MCP Plugin Architecture
 
-<br/>
+Source ↗
 
-<div align="center"><sub>END OF FILE 001</sub></div>
+04. AI Personal Brand Engineer
+
+Agentic Workflows · Knowledge Engineering · Human Supervision
+
+A human-governed AI copilot that transforms engineering experiences, technical knowledge, and project activity into researched and personalized professional content.
+
+Structured research and content-generation workflows.
+Knowledge-grounded drafting and contextual synthesis.
+Human review, approval, and publishing controls.
+Scheduling, analytics, and workflow automation.
+
+Python LLM APIs AI Agents Automation Docker
+
+Source ↗
+
+05. Atlas
+
+Developer Infrastructure · Codebase Intelligence · Architectural Visualization
+
+An interactive codebase exploration tool designed to translate repository structure into comprehensible architectural representations.
+
+Repository structure and dependency visualization.
+Feature-oriented codebase exploration.
+Architectural mapping and product-flow comprehension.
+Visual exports for technical documentation.
+
+TypeScript React Vite Repository Analysis Visualization
+
+Source ↗
+
+06. Real-Time Communication Backend
+
+Asynchronous Systems · Stateful Communication · API Infrastructure
+
+A real-time messaging backend emphasizing authenticated connection management and persistent communication.
+
+Bidirectional WebSocket communication.
+JWT-authenticated connection lifecycles.
+Persistent conversation and message storage.
+Asynchronous API architecture.
+
+Python FastAPI WebSockets PostgreSQL JWT AsyncIO
+
+Source ↗
+
+07. Authentication Infrastructure
+
+Identity Engineering · Access Control · Security Architecture
+
+A reusable authentication service designed around secure identity management and controlled resource access.
+
+Stateless JWT authentication and refresh-token rotation.
+Token revocation and session invalidation.
+Bcrypt credential hashing and role-based authorization.
+Database-backed token auditability and secure cookie handling.
+
+Python FastAPI PostgreSQL JWT bcrypt RBAC
+
+Source ↗
+
+08. Multi-Tenant Task Management API
+
+Backend Architecture · Relational Integrity · Tenant Isolation
+
+A modular REST infrastructure implementing tenant-scoped resource management and authorization boundaries.
+
+Multi-tenant data access and resource isolation.
+Role-based authorization and JWT identity.
+Relational persistence with PostgreSQL.
+Containerization and automated CI/CD.
+
+Python FastAPI PostgreSQL Docker GitHub Actions
+
+Source ↗
+
+CURRENTLY IN PROGRESS
+
+Treadmill — Model Efficiency · AI Infrastructure
+
+An ongoing exploration into reducing model-inference costs while preserving application behavior and reliability.
+
+Sift — Voice-Driven Productivity · Workflow Automation
+
+An emerging voice-first workflow concept focused on converting unstructured voice input into actionable productivity operations.
+
+Selected engineering work — from intelligent orchestration to dependable backend infrastructure.
+
+Explore the complete engineering portfolio →
+
+02 — TECHNICAL ARSENAL
+
+Technologies and paradigms I work with across the software engineering lifecycle.
+
+Discipline	Technologies & Concepts
+Languages	Python, TypeScript, JavaScript, SQL
+Backend Engineering	FastAPI, Node.js, Express, RESTful Architecture
+Data Infrastructure	PostgreSQL, Redis, MongoDB, SQLAlchemy
+AI & Intelligence	RAG, LLMs, Embeddings, Vector Retrieval, Tool Calling
+Communication	WebSockets, HTTP, Asynchronous Messaging
+Security	JWT, RBAC, Cryptographic Verification, OWASP
+Infrastructure	Docker, Linux, Git, GitHub Actions, CI/CD
+Quality Engineering	pytest, Vitest, Integration & Regression Testing
+03 — ENGINEERING PHILOSOPHY
+
+Architectural Clarity
+Favor composable abstractions, explicit boundaries, separation of concerns, and domain-oriented design.
+
+Computational Efficiency
+Approach data access, asynchronous execution, resource utilization, and algorithmic complexity with deliberate precision.
+
+Resilience by Design
+Prioritize deterministic behavior, fault isolation, idempotent operations, and predictable failure semantics.
+
+Security as an Invariant
+Treat identity, authorization, data isolation, and trust boundaries as foundational architectural properties.
+
+Pragmatic Intelligence
+Integrate artificial intelligence where it provides measurable utility, rather than introducing complexity for novelty.
+
+04 — OPEN-SOURCE CONTRIBUTIONS
+
+Contributing to collaborative engineering ecosystems through implementation improvements, testing, and maintainability-oriented changes.
+
+YATL — Exception-handling improvements.
+DeepAlpha — Asynchronous testing infrastructure.
+
+I value rigorous code review, reproducible behavior, meaningful abstractions, and contributions that improve the broader engineering ecosystem.
+
+05 — CURRENT INTELLECTUAL PURSUITS
+
+Exploring the deeper dimensions of modern software architecture:
+
+Distributed systems and fault-tolerant computation.
+Autonomous agents and multi-agent orchestration.
+Retrieval architectures and context-aware inference.
+Database internals and query optimization.
+Scalable service design and infrastructure automation.
+Software architecture, formal reasoning, and system reliability.
+06 — GITHUB ACTIVITY
+
+![GitHub contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=Maherimtiyaz&theme=github-compact&hide_border=true)
+
+07 — CONNECT & COLLABORATE
+
+Open to intellectually stimulating engineering challenges, meaningful open-source initiatives, and opportunities to build systems with real-world utility.
+
+GitHub: @Maherimtiyaz
+Portfolio: https://mahek-fatima.vercel.app/
+LinkedIn: https://www.linkedin.com/in/mahek-fatima
+Medium: https://medium.com/@mahimaher343
+
+Engineering with intent. Architecting with precision. Learning without intellectual complacency.
